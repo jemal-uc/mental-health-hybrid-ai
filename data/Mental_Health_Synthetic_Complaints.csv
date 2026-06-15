@@ -1,0 +1,313 @@
+Original_Question_ID,Patient_Complaint,Urgency_Label
+1590140,"Saya merasa sedikit cemas saat menghadapi ujian, apakah ini tanda mental illness?",Low
+1590140,"Aku sudah beberapa minggu ini merasa murung dan susah tidur, bahkan obat tidur pun tidak efektif.",Medium
+1590140,"Saya merasa sangat cemas dan takut tanpa alasan yang jelas, sampai-sampai saya tidak bisa beraktivitas seperti biasa.",Medium
+1590140,Saya mendengar suara-suara aneh di kamar padahal saya sendiri. Saya takut.,High
+1590140,"Anak saya sering kali mengalami mood swing yang sangat ekstrem, apakah ini gejala mental illness?",Medium
+1590140,"Saya memiliki pikiran untuk menyakiti diri sendiri karena merasa tidak ada harapan lagi, tolong bantu saya.",High
+2110618,"Saya merasa cemas saat menghadapi ujian, apakah ini normal?",Low
+2110618,"Anak saya berusia 10 tahun, belakangan ini sering menarik diri dan tidak mau bermain dengan teman-temannya. Saya khawatir.",Medium
+2110618,Saya sudah beberapa minggu ini merasa sangat murung dan tidak memiliki semangat untuk melakukan aktivitas apa pun. Saya juga memiliki pikiran untuk menyakiti diri sendiri.,High
+2110618,"Saya memiliki kebiasaan makan yang tidak sehat dan merasa tidak bisa berhenti, apakah ini gejala gangguan makan?",Medium
+2110618,"Suami saya sering marah-marah tanpa alasan yang jelas, dan ini sudah berlangsung beberapa bulan. Saya khawatir dengan kondisinya.",Medium
+2110618,Saya mendengar suara-suara yang mengancam saya dan merasa seperti saya sedang diawasi terus-menerus. Saya sangat takut.,High
+6361820,"Saya merasa sedih terus menerus selama beberapa minggu, tapi saya masih bisa melakukan aktivitas sehari-hari.",Medium
+6361820,"Anak saya yang berusia 10 tahun sering mengalami kesulitan konsentrasi dan impulsif, apakah ini gejala ADHD?",Low
+6361820,"Saya merasa sangat cemas dan takut akan sesuatu yang tidak jelas, sampai-sampai saya tidak bisa tidur selama beberapa hari.",Medium
+6361820,"Saya mendengar suara-suara aneh di kamar padahal saya sendiri, dan saya merasa seperti ada yang mengawasi saya.",High
+6361820,"Saya merasa sangat sedih dan tidak memiliki harapan, saya pikir tentang bunuh diri, tapi saya tidak tahu harus berbuat apa.",High
+6361820,"Saya ingin tahu lebih tentang gejala-gejala mental illness, karena saya khawatir bahwa saya atau keluarga saya mungkin mengalami gejala-gejala tersebut.",Low
+9434130,"Saya merasa sedikit cemas saat mau tidur, tapi masih bisa tidur dengan baik. Apakah ini normal?",Low
+9434130,Saya sudah 3 hari ini cemas terus kalau mau tidur sampai gemetaran dan susah tidur.,Medium
+9434130,Saya mendengar suara-suara aneh di kamar padahal saya sendiri. Saya takut.,High
+9434130,"Anak saya selalu murung dan tidak mau makan, saya khawatir dengan kesehatan mentalnya.",Medium
+9434130,"Saya merasa sangat sedih dan tidak memiliki harapan, saya pikir tentang bunuh diri.",High
+9434130,"Saya merasa sangat cemas dan tidak bisa fokus, tapi masih bisa melakukan aktivitas sehari-hari dengan baik.",Medium
+7657263,"Saya merasa sedih terus-menerus selama beberapa minggu, tapi saya masih bisa melakukan aktivitas sehari-hari. Apa yang bisa saya lakukan?",Medium
+7657263,Apa itu gejala awal dari depresi? Saya ingin tahu lebih lanjut tentangnya.,Low
+7657263,"Saya tidak bisa tidur selama beberapa hari dan merasa sangat cemas. Saya sudah mencoba berbagai cara untuk tidur, tapi tidak berhasil.",Medium
+7657263,Saya mendengar suara-suara aneh di kamar padahal saya sendiri. Saya takut.,High
+7657263,Saya merasa sangat sedih dan tidak memiliki harapan. Saya tidak tahu apa yang harus saya lakukan.,High
+7657263,Saya ingin tahu lebih lanjut tentang pengobatan untuk gangguan kecemasan. Apa saja pilihan yang tersedia?,Low
+1619387,"Saya merasa sedikit cemas akhir-akhir ini, tapi saya tidak tahu apa penyebabnya. Apakah ini gejala gangguan kecemasan?",Low
+1619387,Anak saya sudah beberapa minggu ini murung dan tidak mau bermain seperti biasa. Saya khawatir dia mengalami depresi.,Medium
+1619387,"Saya sering merasa kesepian dan tidak memiliki tujuan hidup. Saya sudah mencoba berbagai cara untuk mengatasi ini, tapi tidak berhasil.",Medium
+1619387,Saya mendengar suara-suara aneh di kamar padahal saya sendiri. Saya takut dan tidak tahu apa yang harus dilakukan.,High
+1619387,"Saya merasa sangat sedih dan tidak memiliki harapan hidup. Saya sudah berpikir tentang bunuh diri, tapi saya tidak tahu apa yang harus dilakukan.",High
+1619387,Saya merasa cemas dan tidak bisa tidur karena saya selalu memikirkan tentang masalah keuangan saya. Saya tidak tahu apa yang harus dilakukan.,Medium
+1030153,Saya ingin tahu lebih tentang bagaimana mencari psikiater yang tepat untuk anak saya yang mengalami kesulitan konsentrasi di sekolah.,Low
+1030153,"Aku merasa sangat sedih dan putus asa setelah kehilangan pekerjaan, sampai-sampai aku tidak bisa tidur selama beberapa malam terakhir.",Medium
+1030153,"Saya merasa sangat cemas dan takut akan sesuatu yang tidak jelas, sampai-sampai saya tidak bisa melakukan aktivitas sehari-hari dengan baik.",Medium
+1030153,"Anak saya sering mengalami halusinasi dan berbicara dengan diri sendiri, saya sangat khawatir dengan kondisinya.",High
+1030153,"Saya merasa sangat murung dan tidak memiliki harapan untuk masa depan, sampai-sampai saya memiliki pikiran untuk melakukan sesuatu yang tidak baik pada diri sendiri.",High
+1030153,"Saya ingin tahu lebih tentang bagaimana mengatasi stres dan kecemasan sehari-hari, karena saya merasa sangat terbebani dengan pekerjaan dan kehidupan.",Low
+8022026,"Saya merasa sedikit cemas akhir-akhir ini, tapi masih bisa beraktivitas seperti biasa. Apa yang bisa saya lakukan?",Low
+8022026,Aku merasa sangat murung dan susah tidur sudah beberapa minggu ini. Saya merasa sangat lelah.,Medium
+8022026,Anak saya sering mengalami kecemasan berlebih yang membuatnya tidak bisa bersekolah. Saya sangat khawatir.,Medium
+8022026,Saya merasa seperti sedang dikelilingi oleh suara-suara yang tidak ada. Saya sangat takut.,High
+8022026,Saya merasa sangat putus asa dan memiliki pikiran untuk menyakiti diri sendiri. Tolong bantu saya.,High
+8022026,Suami saya sering mengalami halusinasi dan menjadi agresif. Saya tidak tahu harus berbuat apa.,High
+1155199,"Saya ingin tahu lebih tentang penyakit ini, apa yang menyebabkannya dan bagaimana cara mengobatinya?",Low
+1155199,"Anak saya sudah beberapa minggu ini susah tidur dan selalu murung, saya khawatir dengan kondisinya.",Medium
+1155199,"Saya merasa sangat cemas dan takut saat sendirian, saya mendengar suara-suara aneh dan merasa seperti ada yang mengawasi saya.",High
+1155199,"Saya ingin tahu apakah gejala yang saya alami biasa ataukah ada yang salah, saya merasa sangat lelah dan tidak memiliki semangat.",Low
+1155199,"Suami saya sudah beberapa bulan ini mengalami depresi, saya ingin tahu bagaimana cara membantunya dan apa yang harus saya lakukan.",Medium
+1155199,"Saya merasa sangat putus asa dan tidak memiliki harapan, saya ingin tahu apakah ada yang bisa membantu saya.",High
+7760466,"Saya merasa sedikit cemas ketika menghadapi situasi tertentu, apakah ini normal?",Low
+7760466,"Anak saya sudah beberapa hari ini terlihat murung dan tidak mau berbicara, saya khawatir ada yang salah.",Medium
+7760466,"Saya merasa sangat kesepian dan tidak memiliki tujuan hidup, saya tidak tahu apa yang harus saya lakukan.",Medium
+7760466,"Saya mendengar suara-suara aneh di kamar padahal saya sendiri, saya takut.",High
+7760466,"Saya merasa sangat cemas dan tidak bisa tidur sudah beberapa malam, saya mulai merasa lelah dan putus asa.",Medium
+7760466,"Saya memiliki pikiran untuk menyakiti diri sendiri, saya tidak tahu apa yang harus saya lakukan.",High
+2553795,Saya ingin tahu tentang cara menemukan psikiater yang tepat untuk anak saya yang mengalami kesulitan konsentrasi di sekolah.,Low
+2553795,Aku merasa sangat cemas dan tidak bisa tidur selama beberapa hari ini. Aku khawatir itu berpengaruh pada pekerjaanku.,Medium
+2553795,Anak saya mengalami depresi dan sudah berbicara tentang ingin bunuh diri. Saya sangat khawatir dan tidak tahu harus berbuat apa.,High
+2553795,Saya merasa sedih dan tidak memiliki semangat untuk melakukan apa pun selama beberapa minggu ini. Saya tidak tahu apakah itu normal atau tidak.,Medium
+2553795,Saya mendengar suara-suara aneh di kepala saya dan merasa seperti orang lain mengawasi saya. Saya sangat takut dan tidak tahu apa yang terjadi.,High
+2553795,"Saya ingin tahu tentang cara mengelola stres dan kecemasan sehari-hari. Saya merasa itu mengganggu aktivitas saya, tapi tidak terlalu parah.",Low
+1259439,"Saya ingin tahu lebih banyak tentang penyakit mental yang sedang saya alami, dok. Apa penyebabnya dan bagaimana cara mengobatinya?",Low
+1259439,Aku sudah beberapa minggu ini merasa sangat murung dan tidak bisa tidur. Saya cemas tentang masa depan dan merasa tidak bisa melakukan apa-apa.,Medium
+1259439,Anak saya berusia 10 tahun dan sering mengalami halusinasi. Saya sangat khawatir tentang kondisinya dan tidak tahu harus berbuat apa.,High
+1259439,Saya merasa sangat cemas dan tidak bisa mengontrol emosi saya. Saya sudah beberapa hari ini merasa ingin menyakiti diri sendiri.,High
+1259439,Suami saya mengalami gejala psikosis dan sering berbicara tentang hal-hal yang tidak masuk akal. Saya khawatir tentang keselamatannya dan tidak tahu harus berbuat apa.,High
+1259439,Saya ingin tahu lebih banyak tentang pengobatan untuk gangguan mental yang sedang saya alami. Apa saja pilihan pengobatan yang tersedia dan bagaimana cara memilih yang tepat?,Low
+4197817,Saya merasa sedikit cemas tentang kesehatan mental saya dan ingin tahu lebih banyak tentang sumber daya yang tersedia di daerah saya.,Low
+4197817,"Anak saya sudah beberapa minggu ini terlihat murung dan susah tidur, saya khawatir tentang kesehatan mentalnya.",Medium
+4197817,"Saya merasa sangat tertekan dan telah memiliki pikiran tentang menyakiti diri sendiri, saya butuh bantuan segera.",High
+4197817,Saya telah mengalami gejala kecemasan yang parah selama beberapa bulan terakhir dan ingin tahu tentang opsi pengobatan yang tersedia.,Medium
+4197817,"Saya mendengar suara-suara aneh dan memiliki visi yang tidak nyata, saya takut tentang kesehatan mental saya.",High
+4197817,Saya ingin tahu lebih banyak tentang dukungan sosial dan sumber daya yang tersedia untuk membantu saya mengatasi masalah kesehatan mental.,Low
+3388962,"Saya baru saja diberi resep obat baru oleh dokter, tapi saya masih bingung apa saja efek sampingannya dan bagaimana cara menggunakannya dengan benar.",Low
+3388962,"Saya sudah beberapa minggu ini mengalami kesulitan tidur dan merasa cemas berlebihan setiap hari, saya tidak tahu apa yang harus saya lakukan.",Medium
+3388962,"Saya merasa sangat murung dan tidak memiliki semangat untuk melakukan apa pun, bahkan saya merasa ingin menyakiti diri sendiri.",High
+3388962,"Saya baru saja lupa mengambil obat saya dan saya tidak tahu apa yang harus saya lakukan sekarang, apakah saya harus mengambil dosis ganda atau tidak.",Medium
+3388962,"Saya mendengar suara-suara aneh di kepala saya dan saya merasa seperti sedang diawasi oleh orang lain, saya sangat takut.",High
+3388962,"Saya ingin tahu lebih banyak tentang obat yang saya gunakan sekarang, apakah ada efek sampingan jangka panjang dan bagaimana cara menguranginya.",Low
+5343181,"Saya sudah beberapa minggu ini merasa lebih baik setelah minum obat, apakah saya sudah sembuh dan bisa berhenti minum obat?",Low
+5343181,"Saya merasa sangat cemas dan tidak bisa tidur selama beberapa hari, saya sudah minum obat tapi masih merasa tidak enak, apa yang harus saya lakukan?",Medium
+5343181,"Saya merasa sangat murung dan tidak memiliki semangat untuk melakukan apa pun, saya sudah minum obat selama beberapa bulan tapi tidak ada perubahan, saya merasa ingin menyerah",Medium
+5343181,"Saya mendengar suara-suara aneh di kamar padahal saya sendiri, saya merasa sangat takut dan tidak tahu apa yang harus saya lakukan, saya merasa seperti akan kehilangan kontrol",High
+5343181,"Saya merasa sangat kesal dan marah terus-menerus, saya sudah minum obat tapi tidak ada perubahan, saya merasa ingin melukai diri sendiri atau orang lain",High
+5343181,"Saya merasa sangat lelah dan tidak memiliki energi untuk melakukan apa pun, saya sudah minum obat selama beberapa minggu tapi tidak ada perubahan, saya merasa seperti ingin meninggalkan semua dan tidak peduli lagi",Medium
+5778437,Saya ingin tahu bagaimana cara mendapatkan bantuan untuk membayar obat-obatan yang saya butuhkan?,Low
+5778437,Saya sangat cemas karena tidak bisa membayar obat-obatan yang diperlukan untuk penyakit saya. Apa yang bisa saya lakukan?,Medium
+5778437,Saya merasa sangat putus asa karena tidak bisa membayar obat-obatan yang diperlukan. Saya takut tidak bisa bertahan hidup tanpa obat-obatan tersebut.,High
+5778437,Saya memiliki penyakit yang memerlukan obat-obatan yang sangat mahal. Saya tidak tahu bagaimana cara membayarnya dan saya merasa sangat tertekan.,Medium
+5778437,"Saya sudah mencoba beberapa cara untuk mendapatkan bantuan membayar obat-obatan, tapi semuanya gagal. Saya merasa sangat frustasi dan tidak tahu apa yang harus saya lakukan.",Medium
+5778437,Saya merasa sangat sedih dan putus asa karena tidak bisa membayar obat-obatan yang diperlukan. Saya memiliki pikiran untuk melakukan sesuatu yang tidak baik pada diri saya sendiri.,High
+9541219,"Saya ingin tahu lebih lanjut tentang terapi untuk anak-anak, karena anak saya mengalami kesulitan menghadapi stres di sekolah.",Low
+9541219,"Aku merasa sangat cemas dan susah tidur sudah beberapa malam ini, bahkan obat tidur tidak membantu. Apa yang bisa aku lakukan?",Medium
+9541219,"Saya merasa sangat sedih dan tidak memiliki harapan, sampai-sampai saya berpikir untuk melakukan sesuatu yang tidak bisa dibalik lagi.",High
+9541219,Saya ingin mencari terapis yang tepat untuk membantu saya mengatasi masalah kepercayaan diri saya.,Low
+9541219,Suami saya mengalami depresi berat dan sudah beberapa minggu ini tidak mau keluar rumah atau bertemu dengan siapa pun. Saya sangat khawatir.,Medium
+9541219,Saya mendengar suara-suara aneh dan melihat hal-hal yang tidak ada di depan mata saya. Saya takut akan kehilangan kendali.,High
+3268009,"Saya ingin tahu lebih lanjut tentang jenis pengobatan kesehatan mental yang tersedia, karena saya merasa sedikit cemas akhir-akhir ini.",Low
+3268009,"Aku sudah beberapa minggu ini merasa sangat murung dan tidak bisa tidur dengan baik, sampai-sampai aktivitas harianku terganggu.",Medium
+3268009,"Saya mendengar suara-suara aneh di kamar padahal saya sendiri, dan saya merasa sangat takut. Saya tidak tahu apa yang harus saya lakukan.",High
+3268009,"Anak saya sering mengalami kecemasan berlebihan sebelum ujian, dan saya ingin tahu bagaimana cara membantu dia mengatasi hal ini.",Low
+3268009,Saya merasa sangat putus asa dan memiliki pikiran untuk menyakiti diri sendiri. Saya tidak tahu harus berbuat apa.,High
+3268009,"Suami saya akhir-akhir ini sering marah-marah tanpa sebab yang jelas, dan saya khawatir kalau ini berhubungan dengan kesehatan mentalnya. Saya ingin tahu bagaimana cara membantu dia.",Medium
+3340726,"Saya merasa sedikit cemas ketika menghadapi situasi yang tidak pasti, apakah ini normal?",Low
+3340726,"Saya sudah beberapa minggu ini merasa sangat murung dan tidak memiliki semangat untuk melakukan apa pun, bahkan kegiatan yang biasanya saya sukai.",Medium
+3340726,"Anak saya berusia 10 tahun dan sering mengalami mimpi buruk serta takut sendirian di kamar, bagaimana cara membantunya?",Low
+3340726,"Saya merasa sangat cemas dan takut akan sesuatu yang tidak jelas, sampai-sampai saya tidak bisa tidur selama beberapa hari.",Medium
+3340726,"Saya mendengar suara-suara yang memberitahu saya untuk melakukan hal-hal yang berbahaya, saya sangat takut dan tidak tahu apa yang harus saya lakukan.",High
+3340726,"Suami saya sering marah tanpa alasan yang jelas dan itu membuat saya merasa sangat tidak nyaman di rumah, bagaimana cara menghadapinya?",Medium
+9539480,"Saya merasa sedih dan murung beberapa hari ini, tapi saya tidak tahu penyebabnya. Apakah ada support group yang bisa membantu saya?",Low
+9539480,Saya sangat cemas tentang masa depan saya dan merasa tidak bisa tidur beberapa malam ini. Saya butuh bantuan untuk mengatasi masalah ini.,Medium
+9539480,Saya merasa sangat putus asa dan memiliki pikiran untuk menyakiti diri sendiri. Saya butuh bantuan segera.,High
+9539480,Saya merasa sangat kesepian dan tidak memiliki teman. Saya ingin bergabung dengan support group untuk bertemu orang-orang yang memiliki masalah yang sama.,Low
+9539480,Saya memiliki gejala kecemasan yang parah dan merasa tidak bisa mengatasi masalah ini sendiri. Saya butuh bantuan dari seorang ahli.,Medium
+9539480,Saya mendengar suara-suara aneh dan memiliki halusinasi. Saya sangat takut dan tidak tahu apa yang harus saya lakukan.,High
+4211025,"Saya merasa sedikit cemas akhir-akhir ini, tapi masih bisa melakukan aktivitas sehari-hari dengan normal. Apa yang bisa saya lakukan untuk mengurangi kecemasan ini?",Low
+4211025,Aku sudah beberapa hari ini mengalami kesulitan tidur dan merasa sangat lelah. Saya merasa ini mulai mengganggu aktivitas sehari-hari saya.,Medium
+4211025,Anak saya sering mengalami halusinasi dan berbicara sendiri. Saya sangat khawatir tentang kondisinya.,High
+4211025,Saya merasa sangat sedih dan tidak memiliki semangat untuk melakukan apa pun. Saya sudah beberapa minggu seperti ini dan merasa tidak bisa melawan perasaan ini.,Medium
+4211025,Saya memiliki pikiran untuk menyakiti diri sendiri dan merasa sangat putus asa. Saya tidak tahu harus berbuat apa.,High
+4211025,Suami saya mengalami depresi dan saya ingin tahu apa yang bisa saya lakukan untuk membantunya. Apa saran dari dokter?,Low
+4031860,Saya merasa sedikit cemas tentang kesehatan mental saya dan ingin tahu lebih banyak tentang sumber daya yang tersedia di komunitas saya.,Low
+4031860,"Saya sudah beberapa hari ini merasa sangat murung dan tidak bisa tidur, saya butuh bantuan untuk menemukan therapist yang tepat.",Medium
+4031860,"Saya merasa sangat putus asa dan memiliki pikiran untuk menyakiti diri sendiri, saya butuh bantuan segera.",High
+4031860,"Saya khawatir tentang kesehatan mental anak saya, dia terlihat sangat sedih dan tidak mau berbicara dengan siapa pun.",Medium
+4031860,"Saya ingin tahu lebih banyak tentang pengobatan kesehatan mental yang tersedia di daerah saya, saya merasa sedikit kebingungan.",Low
+4031860,"Saya mendengar suara-suara aneh di kepala saya dan merasa sangat takut, saya butuh bantuan segera untuk mengatasi hal ini.",High
+5215843,"Saya ingin tahu lebih banyak tentang clinical trial untuk penyakit mental, karena saya sudah mencoba banyak obat dan terapi tapi belum ada hasil yang memuaskan.",Low
+5215843,"Saya merasa sangat cemas dan murung setelah mencoba beberapa obat, tapi saya ingin tahu apakah ada clinical trial yang bisa membantu saya.",Medium
+5215843,"Saya sudah beberapa minggu ini mengalami halusinasi dan pikiran yang tidak normal, saya takut saya akan membahayakan diri sendiri atau orang lain.",High
+5215843,"Saya merasa sangat putus asa karena sudah mencoba banyak cara untuk menyembuhkan penyakit mental saya, tapi saya ingin tahu apakah ada clinical trial yang bisa membantu saya sebelum saya melakukan sesuatu yang tidak terkontrol.",High
+5215843,"Saya ingin tahu lebih banyak tentang risiko dan manfaat dari clinical trial untuk penyakit mental, karena saya ingin mencoba semua opsi yang tersedia untuk menyembuhkan penyakit saya.",Low
+5215843,"Saya merasa sangat terisolasi dan kesepian karena penyakit mental saya, dan saya ingin tahu apakah ada clinical trial yang bisa membantu saya mengatasi perasaan ini sebelum saya melakukan sesuatu yang tidak terkontrol.",Medium
+8927672,"Saya ingin tahu lebih banyak tentang Psychiatric Advance Directive, bagaimana cara membuatnya?",Low
+8927672,"Saya sudah beberapa hari ini merasa sangat cemas dan tidak bisa tidur, apa yang harus saya lakukan?",Medium
+8927672,"Anak saya mengalami depresi dan tidak mau makan atau berbicara, saya sangat khawatir.",Medium
+8927672,"Saya memiliki pikiran untuk menyakiti diri sendiri dan merasa sangat putus asa, tolong bantu saya.",High
+8927672,"Saya mendengar suara-suara aneh di kepala saya dan merasa seperti sedang mengalami psikosis, apa yang harus saya lakukan?",High
+8927672,"Saya merasa sangat sedih dan tidak memiliki harapan, saya butuh bantuan segera.",High
+7728364,"Saya merasa sedikit cemas tentang masa depan saya, tapi saya masih bisa melakukan aktivitas sehari-hari dengan normal.",Low
+7728364,"Aku sudah beberapa minggu ini merasa murung dan sulit tidur, bahkan obat tidur tidak bisa membantu. Saya merasa sangat lelah.",Medium
+7728364,"Saya merasa sangat cemas dan takut akan sesuatu yang tidak pasti, sampai-sampai saya tidak bisa makan dan tidur dengan baik.",Medium
+7728364,Saya mendengar suara-suara aneh di kamar padahal saya sendiri. Saya takut dan merasa seperti sedang kehilangan kendali.,High
+7728364,"Saya merasa sangat sedih dan tidak memiliki harapan, sampai-sampai saya berpikir untuk melakukan sesuatu yang tidak bisa dibalik.",High
+7728364,"Saya hanya ingin tahu lebih tentang kesehatan mental dan bagaimana cara menjaganya, karena saya ingin memiliki hidup yang seimbang.",Low
+4194958,"Saya merasa sedih dan cemas setiap hari, tapi saya masih bisa melakukan aktivitas sehari-hari dengan normal.",Low
+4194958,"Aku sudah beberapa minggu ini tidak bisa tidur dengan nyenyak, dan itu membuat aku merasa lelah dan mudah marah.",Medium
+4194958,"Anak saya sering mengalami halusinasi dan berbicara sendiri, saya sangat khawatir dengan keadaannya.",High
+4194958,"Saya merasaPutus asa dan tidak memiliki harapan untuk masa depan, saya merasa ingin menyerah dengan hidup.",High
+4194958,"Saya baru saja mengalami kehilangan orang yang saya cintai, dan saya merasa sedih dan kehilangan arah.",Medium
+4194958,"Saya merasa sangat cemas dan takut akan sesuatu yang tidak pasti, dan itu membuat saya sulit untuk fokus dan melakukan aktivitas sehari-hari.",Medium
+1667863,"Saya merasa sedikit cemas saat menghadapi ujian, apakah ini normal?",Low
+1667863,"Aku sudah beberapa minggu ini merasa murung dan tidak bersemangat, bahkan untuk melakukan hal-hal yang biasa aku sukai.",Medium
+1667863,"Anak saya sering mengeluh tentang teman-temannya dan merasa tidak populer, bagaimana cara membantu anak mengatasi masalah ini?",Low
+1667863,"Saya merasa sangat tertekan dan berpikir untuk meninggalkan pekerjaan, tapi takut tidak memiliki pendapatan.",Medium
+1667863,Saya mendengar suara-suara aneh di kamar padahal saya sendiri. Saya takut.,High
+1667863,"Suami saya sering marah-marah tanpa sebab yang jelas, dan itu membuatku khawatir tentang keamanan di rumah.",High
+8904276,"Saya merasa sedih setiap hari dan tidak tahu apa yang salah, tapi saya masih bisa melakukan aktivitas sehari-hari dengan normal.",Medium
+8904276,"Aku merasa sangat cemas dan takut akan hal-hal yang tidak pasti, sampai-sampai aku kesulitan tidur dan makan.",Medium
+8904276,Saya mendengar suara-suara aneh di kamar padahal saya sendiri. Saya takut.,High
+8904276,"Aku merasa sangat sedih dan tidak memiliki harapan, sampai-sampai aku berpikir untuk melakukan sesuatu yang tidak baik pada diri sendiri.",High
+8904276,"Saya ingin tahu lebih tentang cara mengatasi stres dan cemas, karena saya merasa itu mengganggu aktivitas sehari-hari.",Low
+8904276,"Aku merasa sangat murung dan tidak bisa melakukan apa-apa, sampai-sampai aku merasa tidak berguna dan ingin menghilang.",High
+4283807,"Saya merasa sedikit cemas ketika menghadapi ujian, apakah ini normal?",Low
+4283807,"Aku sudah beberapa minggu ini merasa murung dan tidak ada semangat untuk melakukan apa pun, bahkan makan pun tidak enak.",Medium
+4283807,Saya mendengar suara-suara aneh di kamar padahal saya sendiri. Saya takut.,High
+4283807,"Anak saya sering mengeluh tentang teman-temannya di sekolah dan merasa tidak populer, bagaimana cara membantu anak saya?",Low
+4283807,"Saya merasa sangat kesulitan tidur dan selalu memikirkan tentang kerjaan, sehingga saya merasa sangat lelah dan tidak bisa fokus.",Medium
+4283807,"Saya memiliki pikiran untuk menyakiti diri sendiri karena merasa tidak ada harapan lagi, tolong bantu saya.",High
+8690253,"Saya merasa sedikit cemas tentang kesehatan mental saya, tapi saya tidak tahu harus mulai dari mana untuk mencari bantuan.",Low
+8690253,"Saya sudah beberapa hari ini merasa sangat murung dan tidak bisa tidur, saya merasa seperti tidak ada harapan lagi.",Medium
+8690253,Saya mendengar suara-suara aneh di kamar padahal saya sendiri. Saya takut.,High
+8690253,Saya merasa sangat cemas tentang masa depan saya dan saya tidak tahu bagaimana cara mengatasi perasaan ini.,Medium
+8690253,"Saya memiliki pikiran untuk menyakiti diri sendiri, tapi saya tidak tahu mengapa saya memiliki pikiran seperti itu.",High
+8690253,"Saya merasa sedikit stres tentang pekerjaan saya, tapi saya tidak tahu bagaimana cara mengatasi stres ini.",Low
+2973656,"Saya merasa agak murung akhir-akhir ini, tapi masih bisa beraktivitas seperti biasa.",Low
+2973656,"Aku sudah beberapa minggu ini susah tidur dan merasa sangat cemas setiap hari, sampai-sampai aku tidak bisa fokus pada pekerjaan.",Medium
+2973656,"Saya sering merasa sangat sedih dan tidak berharga, sampai-sampai saya berpikir untuk meninggalkan keluarga saya.",High
+2973656,"Anak saya sering mengeluhkan halusinasi dan mendengar suara-suara aneh, saya sangat khawatir dengan kondisinya.",High
+2973656,"Saya merasa sangat cemas dan takut akan sesuatu yang tidak jelas, tapi masih bisa mengontrol diri saya.",Medium
+2973656,"Saya merasa sangat lelah dan tidak bersemangat, tapi setelah saya mencari informasi, saya rasa itu hanya karena kelelahan biasa.",Low
+4759773,"Saya khawatir dengan teman saya yang terlihat sedih dan murung selama beberapa minggu terakhir, apa yang harus saya lakukan?",Low
+4759773,"Anak saya sudah beberapa hari ini mengeluhkan kesulitan tidur dan terlihat cemas, bagaimana cara membantu?",Medium
+4759773,"Saya merasa sangat cemas dan tidak bisa berhenti memikirkan tentang sesuatu yang buruk, saya takut akan terjadi pada saya atau orang yang saya cintai",Medium
+4759773,"Suami saya sering mengalami halusinasi dan berbicara sendiri, saya sangat khawatir tentang kondisinya",High
+4759773,"Saya merasa sangat sedih dan tidak memiliki harapan, saya sudah beberapa hari ini memikirkan tentang bunuh diri",High
+4759773,"Teman saya mengatakan bahwa dia ingin menyakiti dirinya sendiri karena merasa tidak berguna, saya sangat khawatir dan tidak tahu apa yang harus dilakukan",High
+1511075,"Saya merasa sangat terganggu ketika orang lain selalu memberitahu saya apa yang harus saya lakukan, bagaimana cara saya harus berpikir, dan itu membuat saya merasa tidak berdaya.",Medium
+1511075,"Aku merasa sedikit kesal ketika ada yang memberitahu aku apa yang harus aku lakukan, tapi aku masih bisa mengatasi perasaan itu dan melakukan apa yang aku inginkan.",Low
+1511075,"Saya merasa sangat tertekan dan tidak bisa tidur karena terus-menerus dipaksa untuk melakukan sesuatu yang tidak saya inginkan, dan itu membuat saya merasa sangat cemas dan murung.",Medium
+1511075,Saya merasa sangat putus asa dan memiliki pikiran untuk menyakiti diri sendiri karena merasa tidak bisa mengatasi tekanan dari orang lain yang terus-menerus memberitahu saya apa yang harus saya lakukan.,High
+1511075,"Aku merasa sedikit bingung ketika ada yang memberitahu aku apa yang harus aku lakukan, tapi aku masih bisa bertanya dan mencari informasi lebih lanjut sebelum membuat keputusan.",Low
+1511075,"Saya merasa sangat kesal dan marah ketika ada yang terus-menerus mengganggu saya dan memberitahu saya apa yang harus saya lakukan, dan itu membuat saya merasa sangat tidak nyaman dan ingin melawan.",Medium
+7069853,"Saya merasa cemas setiap kali mendengar berita tentang pandemi, tapi saya ingin tahu apa yang harus saya lakukan untuk menjaga diri sendiri dan orang lain.",Low
+7069853,"Aku sudah beberapa hari ini susah tidur karena terus memikirkan tentang virus dan bagaimana aku bisa tertular, aku mulai merasa sangat lelah dan tidak bisa fokus.",Medium
+7069853,"Saya merasa sangat putus asa dan tidak bisa melihat masa depan, saya merasa seperti tidak ada harapan lagi dan saya tidak tahu apa yang harus saya lakukan.",High
+7069853,"Saya merasa sangat cemas tentang keselamatan anak saya, saya ingin tahu apa yang bisa saya lakukan untuk melindungi mereka dari virus.",Medium
+7069853,"Saya mendengar suara-suara aneh di kepala saya dan saya merasa seperti sedang kehilangan kendali, saya sangat takut dan tidak tahu apa yang harus saya lakukan.",High
+7069853,"Saya merasa sangat murung dan tidak bisa melakukan apa-apa, saya merasa seperti sedang terjebak dalam situasi yang tidak ada jalan keluarnya.",Medium
+4181750,"Saya merasa cemas dan murung setelah membaca berita tentang penyebaran penyakit baru, apakah itu wajar?",Low
+4181750,"Anak saya sering mengeluh sakit kepala dan sulit tidur setelah menggunakan gadget sebelum tidur, apa yang harus saya lakukan?",Medium
+4181750,"Saya merasa sangat tertekan dan memiliki pikiran untuk menyakiti diri sendiri, saya butuh bantuan",High
+4181750,Saya ingin tahu lebih tentang cara mengenali informasi kesehatan yang akurat dan tepercaya di internet,Low
+4181750,"Saya mengalami gejala kecemasan berlebihan dan sulit mengontrol emosi setelah mengalami kejadian traumatis, apa yang harus saya lakukan?",Medium
+4181750,"Saya mendengar suara-suara aneh dan memiliki halusinasi visual, saya takut akan kehilangan kendali",High
+2554141,"Saya merasa sedikit cemas tentang pandemi ini, tapi saya ingin tahu bagaimana cara membuat rencana untuk menghadapinya.",Low
+2554141,Saya sudah 2 minggu ini mengalami kesulitan tidur karena terus memikirkan tentang pandemi. Saya merasa sangat cemas.,Medium
+2554141,Saya merasa sangat putus asa dan tidak bisa menghadapi situasi ini lagi. Saya memiliki pikiran untuk menyakiti diri sendiri.,High
+2554141,"Saya merasa sedikit murung karena saya tidak bisa bertemu dengan teman-teman saya seperti biasa, tapi saya masih bisa melakukan aktivitas sehari-hari.",Low
+2554141,Saya memiliki anak kecil dan saya sangat khawatir tentang bagaimana cara menjaga mereka tetap aman selama pandemi ini. Saya merasa sangat cemas dan tidak tahu apa yang harus dilakukan.,Medium
+2554141,Saya mendengar suara-suara aneh di rumah dan saya merasa seperti saya sedang dikuntit oleh seseorang. Saya sangat takut dan tidak tahu apa yang harus dilakukan.,High
+9100298,"Saya merasa sangat kesepian setelah pindah ke kota baru, Dok. Saya tidak punya teman di sini dan merasa sangat sulit untuk beradaptasi.",Medium
+9100298,"Aku merasa sedih berkepanjangan, Dok. Saya kehilangan pekerjaan dan merasa tidak berguna. Saya tidak tahu harus berbuat apa.",Medium
+9100298,"Dok, saya mendengar suara-suara aneh di kamar dan merasa seperti ada yang mengawasi saya. Saya takut sekali.",High
+9100298,"Saya ingin tahu bagaimana cara mengatasi kesepian, Dok. Saya merasa kesepian setelah ditinggal oleh teman-teman saya.",Low
+9100298,"Saya merasa sangat cemas dan gelisah, Dok. Saya tidak bisa tidur dan merasa seperti ada yang tidak beres.",Medium
+9100298,"Dok, saya merasa ingin melakukan sesuatu yang tidak baik pada diri saya sendiri. Saya tidak tahu harus berbuat apa dan merasa sangat putus asa.",High
+2884887,"Saya merasa sangat lelah dan lesu setiap hari, apakah ini karena kurangnya olahraga atau pola makan yang tidak seimbang?",Low
+2884887,"Saya sudah beberapa minggu ini mengalami insomnia dan merasa sangat cemas, saya tidak bisa tidur dan merasa sangat terganggu dalam aktivitas sehari-hari.",Medium
+2884887,"Saya merasa sangat murung dan kehilangan minat dalam melakukan aktivitas yang biasanya saya sukai, saya merasa seperti tidak memiliki harapan lagi.",Medium
+2884887,"Saya merasa sangat tertekan dan memiliki pikiran untuk melukai diri sendiri, saya tidak tahu apa yang harus saya lakukan.",High
+2884887,"Saya merasa sangat cemas dan memiliki gejala panik, saya merasa seperti tidak bisa bernapas dan merasa sangat takut.",Medium
+2884887,"Saya mendengar suara-suara aneh dan memiliki halusinasi, saya merasa sangat takut dan tidak tahu apa yang sedang terjadi.",High
+9250044,"Saya merasa sedikit cemas saat sendirian di rumah, tapi saya bisa mengatasi dengan menonton TV atau membaca buku.",Low
+9250044,"Saya sudah beberapa hari ini merasa sangat murung dan tidak memiliki energi untuk melakukan apa pun, bahkan kegiatan yang biasa saya sukai.",Medium
+9250044,"Saya merasa sangat kesepian dan tidak memiliki siapa pun untuk berbicara, saya bahkan mempertimbangkan untuk melakukan sesuatu yang tidak baik pada diri saya sendiri.",High
+9250044,"Saya merasa sedikit stres karena tidak bisa bertemu dengan teman-teman saya, tapi saya masih bisa melakukan kegiatan lain seperti belajar bahasa baru atau berolahraga.",Low
+9250044,"Saya merasa sangat cemas dan takut akan sesuatu yang tidak pasti, saya bahkan tidak bisa tidur karena terus memikirkan hal itu.",Medium
+9250044,"Saya mendengar suara-suara aneh dan melihat hal-hal yang tidak nyata, saya merasa seperti sedang kehilangan kendali atas diri saya sendiri.",High
+3597720,"Aku merasa sangat cemas karena tidak bisa menghadiri acara yang aku tunggu-tunggu, rasanya sangat mengganggu pikiranku.",Medium
+3597720,"Dok, aku sudah beberapa hari ini merasa sedih dan tidak bisa tidur, aku merasa tidak ada harapan lagi.",High
+3597720,"Aku merasa sangat lelah dan tidak bisa melakukan aktivitas sehari-hari, aku merasa sangat tidak berenergi.",Medium
+3597720,"Aku mendengar suara-suara aneh di rumahku dan aku merasa sangat takut, aku tidak tahu apa yang harus aku lakukan.",High
+3597720,"Aku merasa sangat kesal karena tidak bisa melakukan hal-hal yang aku sukai, aku merasa sangat terbatas.",Low
+3597720,"Aku memiliki pikiran untuk menyakiti diri sendiri, aku merasa sangat putus asa dan tidak tahu apa yang harus aku lakukan.",High
+7535002,Saya merasa sedih dan putus asa setelah kehilangan pekerjaan saya. Saya pikir saya tidak bisa melakukan apa-apa lagi.,Medium
+7535002,Aku merasa sangat cemas dan takut kalau aku akan gagal dalam ujian besok. Saya tidak bisa tidur karena pikiran itu terus-menerus.,Low
+7535002,Saya mendengar suara-suara aneh di kamar padahal saya sendiri. Saya takut dan merasa seperti saya sedang kehilangan kendali.,High
+7535002,Saya merasa sangat sedih dan murung setelah putus dengan pacar saya. Saya tidak bisa makan dan tidur dengan baik.,Medium
+7535002,Aku merasa seperti saya tidak bisa melakukan apa-apa lagi. Saya pikir saya adalah beban bagi keluarga saya dan saya ingin menghilang.,High
+7535002,Saya merasa cemas dan takut kalau saya akan terkena penyakit serius. Saya tidak bisa berhenti memikirkan tentang itu dan saya merasa sangat tidak nyaman.,Medium
+4134858,"Saya merasa sedih dan kehilangan harapan karena saya kehilangan pekerjaan saya beberapa minggu yang lalu. Saya mencoba mencari pekerjaan baru, tapi saya merasa sangat cemas dan tidak percaya diri.",Medium
+4134858,Saya merasa sangat kesal dan marah karena saya tidak bisa bertemu dengan teman-teman saya karena pandemi. Saya merasa sangat terisolasi dan tidak tahu apa yang harus saya lakukan.,Low
+4134858,Saya memiliki pikiran untuk menyakiti diri sendiri karena saya merasa sangat kesepian dan tidak ada yang peduli tentang saya. Saya merasa sangat putus asa dan tidak tahu apa yang harus saya lakukan.,High
+4134858,Saya merasa sangat cemas dan takut karena saya khawatir saya atau keluarga saya akan tertular COVID-19. Saya merasa sangat tidak aman dan tidak tahu apa yang harus saya lakukan.,Medium
+4134858,"Saya merasa sedih dan kehilangan karena saya kehilangan hewan peliharaan saya beberapa hari yang lalu. Saya mencoba untuk mengatasi kesedihan saya, tapi saya merasa sangat sulit.",Low
+4134858,Saya memiliki halusinasi dan mendengar suara-suara aneh. Saya merasa sangat takut dan tidak tahu apa yang harus saya lakukan. Saya merasa sangat tidak stabil dan tidak bisa mengontrol diri saya.,High
+9676742,"Saya ingin tahu cara menemukan dokter keluarga yang tepat untuk anak saya, karena anak saya sering sakit.",Low
+9676742,"Saya merasa sangat cemas dan tidak bisa tidur selama beberapa hari, apakah saya perlu mengunjungi seorang psikolog?",Medium
+9676742,"Saya mendengar suara-suara aneh di kamar saya dan merasa sangat takut, apakah saya perlu mengunjungi seorang psikiater?",High
+9676742,"Saya merasa sangat sedih dan murung selama beberapa minggu, apakah saya perlu berbicara dengan seorang konselor?",Medium
+9676742,"Saya ingin tahu perbedaan antara dokter, psikiater, psikolog, dan konselor, karena saya tidak tahu siapa yang harus saya kunjungi.",Low
+9676742,"Saya memiliki pikiran untuk menyakiti diri sendiri dan merasa sangat putus asa, saya perlu bantuan segera.",High
+2612846,Saya ingin tahu bagaimana cara untuk bertemu dengan seorang psikiater di daerah saya?,Low
+2612846,"Saya merasa sangat cemas dan susah tidur selama beberapa hari ini, apakah saya perlu kunjungan ke psikiater?",Medium
+2612846,"Anak saya sering mengalami halusinasi dan berbicara sendiri, saya sangat khawatir tentang kondisinya.",High
+2612846,"Saya merasa sedih dan murung selama beberapa minggu ini, tapi saya tidak tahu apakah saya perlu bantuan psikiater atau tidak.",Medium
+2612846,"Saya memiliki pikiran untuk menyakiti diri sendiri dan saya tidak tahu harus berbuat apa, tolong bantu saya.",High
+2612846,Saya ingin tahu lebih banyak tentang program kesehatan mental di daerah saya dan bagaimana cara untuk bergabung.,Low
+3166337,Saya ingin tahu cara melihat seorang psikolog karena saya merasa sedikit cemas akhir-akhir ini.,Low
+3166337,"Saya sudah beberapa minggu ini merasa sangat murung dan susah tidur, apakah saya perlu kunjungan ke psikolog?",Medium
+3166337,"Anak saya mengalami gangguan mental yang parah dan sering mengancam untuk menyakiti dirinya sendiri, saya sangat khawatir.",High
+3166337,"Saya merasa sangat cemas dan takut ketika sendirian di rumah, apakah ada psikolog yang bisa membantu saya?",Medium
+3166337,"Saya mendengar suara-suara aneh dan melihat hal-hal yang tidak ada, saya sangat takut dan tidak tahu apa yang harus dilakukan.",High
+3166337,Saya ingin tahu apakah biaya kunjungan ke psikolog bisa dibayar dengan asuransi kesehatan atau tidak.,Low
+7009409,"Saya merasa sedih beberapa hari ini dan ingin bicara dengan seseorang, tapi saya tidak tahu harus memulai dari mana untuk mencari konselor.",Low
+7009409,"Saya sudah beberapa minggu ini merasa sangat cemas dan susah tidur, saya butuh bantuan seorang konselor tapi saya khawatir dengan biayanya.",Medium
+7009409,"Saya merasa sangat tersakiti dan memiliki pikiran untuk menyakiti diri sendiri, saya butuh bantuan segera dari seorang konselor.",High
+7009409,"Saya ingin mencari konselor yang tepat untuk membantu saya mengatasi masalah perkawinan, tapi saya tidak tahu harus mencari di mana.",Low
+7009409,"Saya merasa sangat murung dan kehilangan minat pada aktivitas yang saya sukai, saya butuh bantuan dari seorang konselor untuk mengatasi perasaan ini.",Medium
+7009409,"Saya mendengar suara-suara aneh dan memiliki halusinasi, saya sangat takut dan butuh bantuan segera dari seorang konselor.",High
+9630578,"Saya merasa sedih dan murung sejak beberapa minggu terakhir, tapi saya masih bisa melakukan aktivitas sehari-hari. Apa yang harus saya lakukan?",Medium
+9630578,Saya mencari support group untuk membantu saya mengatasi masalah kesehatan mental. Bagaimana cara menemukannya?,Low
+9630578,Saya merasa sangat cemas dan takut sehingga saya tidak bisa tidur selama beberapa hari. Saya juga merasa tidak bisa mengontrol emosi saya.,Medium
+9630578,Saya mendengar suara-suara aneh di kepala saya dan merasa seperti saya sedang dikontrol oleh sesuatu. Saya sangat takut dan tidak tahu apa yang harus saya lakukan.,High
+9630578,"Saya merasa sedih dan tidak bisa mengatasi masalah kesehatan mental saya. Saya pernah mencoba bunuh diri beberapa kali, tapi saya masih ingin mencari bantuan.",High
+9630578,Saya mencari informasi tentang support group untuk keluarga saya yang menderita skizofrenia. Apa yang bisa saya lakukan untuk membantu mereka?,Low
+1585622,"Saya khawatir anak saya yang berusia 10 tahun sering murung dan tidak mau bermain seperti biasanya, apakah ini tanda masalah kesehatan mental?",Low
+1585622,"Aku merasa sangat cemas dan tidak bisa tidur sudah 5 hari ini, rasanya ada yang menghantui pikiranku terus-menerus",Medium
+1585622,"Saya mendengar suara-suara aneh di kamar padahal saya sendiri, dan saya merasa seperti ingin melukai diri sendiri",High
+1585622,"Saya ingin tahu lebih tentang layanan kesehatan mental untuk anak-anak, karena saya ingin membantu keponakan saya yang mengalami depresi",Low
+1585622,"Aku merasa sangat sedih dan tidak memiliki semangat untuk melakukan apa pun, bahkan untuk makan dan tidur pun saya merasa lelah",Medium
+1585622,"Saya melihat anak saya melakukan tindakan yang membahayakan diri sendiri, seperti memotong tangannya, dan saya tidak tahu harus berbuat apa",High
+1833460,"Saya merasa sedih dan tidak bersemangat beberapa hari ini, tapi saya masih bisa melakukan aktivitas sehari-hari dengan normal.",Low
+1833460,"Saya sudah beberapa minggu ini merasa cemas dan susah tidur, saya merasa sangat lelah dan tidak bisa fokus pada pekerjaan.",Medium
+1833460,"Saya mendengar suara-suara aneh di kamar padahal saya sendiri dan saya merasa sangat takut, saya tidak tahu apa yang harus saya lakukan.",High
+1833460,"Saya merasa sangat sedih dan tidak bersemangat setelah kehilangan pekerjaan, saya merasa tidak berguna dan tidak tahu apa yang harus saya lakukan.",Medium
+1833460,"Saya merasa sangat cemas dan takut setelah mengalami kejadian traumatis, saya tidak bisa tidur dan merasa sangat tidak nyaman.",High
+1833460,"Saya ingin tahu lebih banyak tentang kesehatan mental dan bagaimana cara mengatasi stres, saya merasa sangat penasaran.",Low
+6981545,"Saya merasa sedih dan tidak bersemangat beberapa hari ini, dok. Apa yang bisa saya lakukan?",Low
+6981545,Saya sudah beberapa minggu ini tidak bisa tidur dengan baik dan merasa sangat cemas. Saya khawatir ini akan mempengaruhi pekerjaan saya.,Medium
+6981545,Aku merasa sangat sedih dan ingin menyakiti diri sendiri. Saya tidak tahu apa yang harus saya lakukan lagi.,High
+6981545,"Suami saya selalu merasa murung dan tidak ingin berbicara dengan siapa pun. Saya khawatir dia mungkin depresi, tapi saya tidak tahu bagaimana membantunya.",Medium
+6981545,Saya baru saja melahirkan dan merasa sangat sedih dan lelah. Saya tidak tahu apakah ini normal atau tidak.,Low
+6981545,Aku mendengar suara-suara yang tidak ada di kamar dan merasa seperti ada orang lain yang mengontrol pikiranku. Saya sangat takut.,High
+2115228,"Saya merasa cemas dan murung terus-menerus selama beberapa hari ini, apakah ada self-help materials yang bisa saya gunakan untuk mengatasi gejala ini?",Low
+2115228,"Anak saya yang berusia 12 tahun sering merasa takut dan cemas sebelum tidur, sudah beberapa hari ini dia tidak bisa tidur dengan nyenyak. Apa yang bisa saya lakukan untuk membantunya?",Medium
+2115228,"Saya sudah beberapa minggu ini merasa sangat cemas dan tidak bisa melakukan aktivitas sehari-hari, saya merasa seperti tidak bisa mengontrol diri saya sendiri. Apakah ada yang bisa membantu saya?",Medium
+2115228,Saya sering mendengar suara-suara aneh di kamar saya dan merasa seperti ada orang lain yang mengawasi saya. Saya sangat takut dan tidak tahu apa yang harus saya lakukan.,High
+2115228,"Saya merasa sangat putus asa dan tidak memiliki harapan untuk masa depan saya, saya sering berpikir tentang bunuh diri. Apakah ada yang bisa membantu saya?",High
+2115228,"Saya merasa cemas dan tidak nyaman ketika berada di tempat umum, apakah ada self-help materials yang bisa saya gunakan untuk mengatasi gejala ini?",Low
+9020440,"Saya merasa sedih dan murung selama beberapa hari terakhir, tapi saya masih bisa melakukan aktivitas sehari-hari.",Low
+9020440,"Aku merasa sangat cemas dan tidak bisa tidur sudah 5 hari ini, saya merasa sangat lelah dan tidak bisa fokus pada pekerjaan.",Medium
+9020440,"Saya merasa sedih dan murung yang sangat parah, saya tidak bisa melakukan aktivitas sehari-hari dan merasa ingin menyakiti diri sendiri.",High
+9020440,"Saya merasa sangat bersemangat dan memiliki banyak ide, tapi kemudian saya merasa sedih dan murung, saya tidak tahu apa yang terjadi pada saya.",Medium
+9020440,"Saya merasa sangat lelah dan tidak bisa fokus pada pekerjaan, saya merasa sedih dan murung, tapi saya masih bisa melakukan aktivitas sehari-hari.",Low
+9020440,"Saya mendengar suara-suara aneh dan merasa seperti ada yang mengawasi saya, saya merasa sangat takut dan tidak bisa tidur.",High
