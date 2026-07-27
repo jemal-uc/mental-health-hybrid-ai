@@ -1,0 +1,58 @@
+{
+    "training_date": "2026-06-15 21:09:10",
+    "dataset_info": {
+        "total_samples": 312,
+        "train_samples": 249,
+        "test_samples": 63,
+        "data_source": "Synthetic (LLM Augmented) - Butuh integrasi data nyata ke depannya."
+    },
+    "best_parameters": {
+        "clf__C": 1.0,
+        "clf__max_iter": 1000,
+        "tfidf__max_features": 3000,
+        "tfidf__ngram_range": [
+            1,
+            2
+        ]
+    },
+    "evaluation_metrics": {
+        "accuracy": 0.8413,
+        "macro_precision": 0.8428,
+        "macro_recall": 0.8414,
+        "macro_f1_score": 0.8406,
+        "cv_best_f1_score": 0.8837
+    },
+    "classification_report": {
+        "High": {
+            "precision": 1.0,
+            "recall": 0.9090909090909091,
+            "f1-score": 0.9523809523809523,
+            "support": 22.0
+        },
+        "Low": {
+            "precision": 0.7368421052631579,
+            "recall": 0.8235294117647058,
+            "f1-score": 0.7777777777777778,
+            "support": 17.0
+        },
+        "Medium": {
+            "precision": 0.7916666666666666,
+            "recall": 0.7916666666666666,
+            "f1-score": 0.7916666666666666,
+            "support": 24.0
+        },
+        "accuracy": 0.8412698412698413,
+        "macro avg": {
+            "precision": 0.8428362573099415,
+            "recall": 0.8414289958407605,
+            "f1-score": 0.8406084656084656,
+            "support": 63.0
+        },
+        "weighted avg": {
+            "precision": 0.849624060150376,
+            "recall": 0.8412698412698413,
+            "f1-score": 0.8440413202317965,
+            "support": 63.0
+        }
+    }
+}

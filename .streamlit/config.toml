@@ -1,0 +1,15 @@
+[theme]
+# Warna utama aplikasi (mempengaruhi tombol utama, slider, progress bar)
+primaryColor = "#0068c9"
+
+# Warna latar belakang utama halaman
+backgroundColor = "#f8f9fa"
+
+# Warna latar belakang bagian sidebar
+secondaryBackgroundColor = "#e0e5ec"
+
+# Warna teks utama
+textColor = "#1e1e1e"
+
+# Jenis font (pilihan: "sans serif", "serif", "monospace")
+font = "sans serif"
