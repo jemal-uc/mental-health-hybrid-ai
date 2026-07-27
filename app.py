@@ -75,7 +75,7 @@ st.sidebar.info("**Decision Engine Protocol:** \nRouting LLM akan aktif jika kri
 # 5. HALAMAN UTAMA: CLINICAL TRIAGE
 # ==========================================
 if menu == "🩺 Clinical Triage":
-    st.title("🩺 Advanced Clinical Triage & Hybrid AI")
+    st.title("🩺 Clinical Triage & Hybrid AI")
     patient_input = st.text_area("Teks Keluhan/Anamnesis:", height=120)
     
     if st.button("Proses Analisis", type="primary"):
