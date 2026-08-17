@@ -14,6 +14,7 @@ st.set_page_config(page_title="Pro Clinical AI Triaging", page_icon="🧠", layo
 
 COST_PER_1M_PROMPT = 0.05
 COST_PER_1M_COMPLETION = 0.08
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-20b")
 
 if 'history' not in st.session_state:
     st.session_state.history = []
@@ -150,7 +151,7 @@ if menu == "🩺 Clinical Triage":
                         report_data = None
                         
                     else:
-                        st.write("Memicu Groq API (Llama 3.1 8B)...")
+                        st.write(f"Memicu Groq API ({GROQ_MODEL})...")
                         if is_emergency:
                             st.error("🚨 PROTOKOL KRISIS AKTIF!")
                             
@@ -164,7 +165,7 @@ if menu == "🩺 Clinical Triage":
                         """
                         try:
                             response = groq_client.chat.completions.create(
-                                model="llama-3.1-8b-instant",
+                                model=GROQ_MODEL,
                                 messages=[{"role": "user", "content": prompt}],
                                 response_format={"type": "json_object"},
                                 temperature=0.1
